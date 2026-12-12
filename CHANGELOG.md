@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.0] - 2026-12-12
+
+### Siobi Music (fork of LastWave)
+
+* Rebranded to Siobi Music / mrobis Studio (`id.mrobis.siobimusic`), new icon, in-app updater pointed at this repository, upstream Sentry telemetry disabled by default. Based on LastWave 5.4.0; GPL-3.0, see README and LICENSE.
+
 ## [5.2.1] - 2026-11-13
 
 ### ✨ What's New
