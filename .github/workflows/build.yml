@@ -1,8 +1,8 @@
-name: Build LastWave APK
+name: Upstream Build (disabled in Siobi Music fork)
 
 on:
   push:
-    branches: [ main, master, 'feat/**', 'feature/**' ]
+    branches: [ upstream-ci-disabled ]
     paths-ignore:
       - '**.md'
       - 'Screenshot/**'
